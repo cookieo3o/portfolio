@@ -165,7 +165,7 @@ const projects = [
   {
     title: "그라운드 시소 리뉴얼",
     team: "1명",
-    period: "7일",
+    period: "20일",
     workType: "웹 - 반응형 미구현",
     development: "메인 페이지 퍼블리싱 \n JavaScript 인터랙션 구현",
     design: "전체 UI 디자인 및 레이아웃 구성 \n 브랜드 아이덴티티를 반영한 로고 리디자인 \n 브랜드 컬러 기획 및 메인 비주얼 설계",
@@ -179,7 +179,7 @@ const projects = [
   {
     title: "세븐틴 리뉴얼",
     team: "1명",
-    period: "7일",
+    period: "20일",
     workType: "웹 - 반응형 미구현",
     development: "앨범 콘셉트를 반영한 웹 페이지 퍼블리싱 \n JavaScript 인터랙션 구현",
     design: "8th MINI ALBUM 콘셉트 기반 전체 UI 디자인 \n 앨범 커버에 어울리는 컬러 톤 기획 \n 음악 콘셉트를 반영한 비주얼 무드 구성",
@@ -246,7 +246,7 @@ const projects = [
   {
     title: "BOOK STORE",
     team: "1명",
-    period: "20일",
+    period: "25일",
     workType: "리엑트 구현 및 학습",
     development: "React 기반 페이지 구현 \n 컴포넌트를 활용한 UI 구성 \n JavaScript를 활용한 기능 구현",
     design: "전체 페이지 UI 디자인 \n 레이아웃 및 컬러 구성 \n 시각 요소 디자인성",
@@ -255,18 +255,8 @@ const projects = [
     buttons: [
       { text: "사이트 바로가기", url: "https://69b8e0cf2f6e526d0106d4fa--bookstore-renewal.netlify.app/", class: "site-shortcut" }
     ]
-  },
-  {
-    title: "Oh! My Pudding",
-    team: "1명",
-    period: "작업 진행 중...💭",
-    workType: "개인 브랜드 브랜딩",
-    desc: "Oh! My Pudding은 이름 그대로 ‘오! 귀여운 나의 푸딩’ 이란 느낌의 감탄사를 염두에 두어지었습니다. \n 각각 다른 성격과 외형을 가진 푸딩 친구들의 굿즈와 그 푸딩들을 맛볼 수 있게 카페까지 같이 운영되는 걸 생각하며 작업 진행 중입니다. ",
-    image: "./image/popup-project11.png",
-    buttons: []
   }
 ];
-
 
 
 /* 팝업 요소 */
