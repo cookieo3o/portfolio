@@ -1735,6 +1735,7 @@ body {
   color: #735A96;
 }
 
+/* 팝업 공통 부분 - 설명 */
 .popup-explain-wrap .popup-explain-inner .popup-explain .popup-desc-title {
   font-size: 20px;
   font-weight: 500;
