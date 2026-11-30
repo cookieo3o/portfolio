@@ -119,12 +119,12 @@ tabs.forEach(tab => {
     //모든 콘텐츠 숨기기
     contents.forEach(content => {
       content.classList.remove('active');
-    });
+   });
 
     //클릭한 탭에 맞는 콘텐츠 보여주기
     const target = tab.getAttribute('data-target');
     document.getElementById(target).classList.add('active');
-  });
+ });
 });
 
 
@@ -135,17 +135,10 @@ const projects = [
     team: "1명",
     period: "20일",
     workType: "웹 - 반응형 구현",
-    desc: "국립공원단 리뉴얼 프로젝트를 진행했습니다. \n디자인부터 퍼블리싱까지 전 과정을 맡으며 브랜드의 정체성을 유지하는 동시에 사용자 편의성을 높이는 방향으로 작업했습니다. \n이를 통해 브랜드 아이덴티티와 사용성의 균형에 대해 많은 것을 배울 수 있었습니다.",
+    development: "전체 페이지 퍼블리싱 \n JavaScript 인터랙션 구현 \n 반응형 웹 구현",
+    design: "전체 UI 디자인 \n 레이아웃 및 컬러 기획",
+    workPoint: "브랜드의 정체성을 유지하면서 직관적인 UI와 편리한 사용자 경험 구현에 중점",
     image: "./image/popup-project01.png",
-    icons: [
-      "./image/icon01.png",
-      "./image/icon02.png",
-      "./image/icon03.png",
-      "./image/icon05.png",
-      "./image/icon06.png",
-      "./image/icon07.png",
-      "./image/icon08.png"
-    ],
     buttons: [
       { text: "기획서", url: "https://www.figma.com/design/Ui8qBzNovI6ykrwsKE71ma/%EB%A6%AC%EB%89%B4%EC%96%BC?node-id=0-1&t=pplHimV6iWnsMijq-1" },
       { text: "사이트 바로가기", url: "https://cookieo3o.github.io/national-park/", class: "site-shortcut" },
@@ -158,15 +151,10 @@ const projects = [
     team: "4명",
     period: "30일",
     workType: "웹 - 반응형 구현",
-    desc: "팀원들과 협업해 다양한 아이디어를 반영하며 사용자 경험을 중심으로 구조를 개선하였습니다. \n메인 페이지에서는 NEWS와 SOFTWARE 부분을 디자인하였으며 SOFTWARE· VIDEO· STORE 부분을 구현하였습니다. \n서브 페이지는 SOFTWARE의 커비·PLAY VIDEO 그리고 고객지원에 스위치1을 구현 및 디자인하였고 기획서 전체 디자인하였습니다.",
+    development: "메인 페이지 SOFTWARE·VIDEO·STORE 구현 \n 서브 페이지 SOFTWARE(커비)·PLAY VIDEO·고객지원(스위치 1) 구현",
+    design: "메인 페이지 NEWS·SOFTWARE 디자인 \n 서브 페이지 SOFTWARE(커비)·PLAY VIDEO·고객지원(스위치 1) 디자인 \n 전체 프로젝트 기획서 디자인",
+    workPoint: "팀원들과 다양한 아이디어를 공유하고 조율하며 사용자 경험을 고려한 직관적인 페이지 구조 개선에 중점",
     image: "./image/popup-project02.png",
-    icons: [
-      "./image/icon01.png",
-      "./image/icon03.png",
-      "./image/icon04.png",
-      "./image/icon05.png",
-      "./image/icon06.png"
-    ],
     buttons: [
       { text: "기획서", url: "https://www.figma.com/deck/2hkRy8kETUx1tDq8r8znSL/%EB%8B%8C%ED%85%90%EB%8F%84-%EA%B8%B0%ED%9A%8D%EC%84%9C?node-id=1-186" },
       { text: "사이트 바로가기", url: "https://github.com/cookieo3o/nintendo-renwal/", class: "site-shortcut" },
@@ -179,15 +167,10 @@ const projects = [
     team: "1명",
     period: "7일",
     workType: "웹 - 반응형 미구현",
-    desc: "브랜드 의미를 반영하여 시선이 집중될 수 있게 메인 비주얼을 설계했습니다. \n브랜드 아이덴티티와 컬러를 기반으로 로고를 리디자인하며 디자인 뿐만 아니라 구현까지 진행하였습니다. \n첫 프로젝트에서 겪은 다양한 시행착오를 통해 기본 역량을 다지고 한 단계 성장할 수 있었습니다.",
+    development: "메인 페이지 퍼블리싱 \n JavaScript 인터랙션 구현",
+    design: "전체 UI 디자인 및 레이아웃 구성 \n 브랜드 아이덴티티를 반영한 로고 리디자인 \n 브랜드 컬러 기획 및 메인 비주얼 설계",
+    workPoint: "브랜드의 정체성과 전시 콘텐츠의 특성을 시각적으로 표현하고 시선이 집중되는 메인 비주얼과 일관된 디자인 구성에 중점",
     image: "./image/popup-project03.png",
-    icons: [
-      "./image/icon01.png",
-      "./image/icon02.png",
-      "./image/icon03.png",
-      "./image/icon07.png",
-      "./image/icon08.png"
-    ],
     buttons: [
       { text: "웹 스타일 가이드", url: "https://cookieo3o.github.io/siso/style%20guide.pdf" },
       { text: "사이트 바로가기", url: "https://cookieo3o.github.io/siso/", class: "site-shortcut" }
@@ -198,15 +181,10 @@ const projects = [
     team: "1명",
     period: "7일",
     workType: "웹 - 반응형 미구현",
-    desc: "8th MINI ALBUM의 수록곡 Ready to Love 콘셉트를 중심으로 전체 디자인 방향을 재구성하여 앨범 커버에 맞게 컬러 톤과 비주얼 무드를 섬세하게 조정했습니다.\n이번 작업을 통해 음악 콘셉트를 시각 요소로 해석하여 표현 방식에 대해 깊이 있게 경험할 수 있었습니다.",
+    development: "앨범 콘셉트를 반영한 웹 페이지 퍼블리싱 \n JavaScript 인터랙션 구현",
+    design: "8th MINI ALBUM 콘셉트 기반 전체 UI 디자인 \n 앨범 커버에 어울리는 컬러 톤 기획 \n 음악 콘셉트를 반영한 비주얼 무드 구성",
+    workPoint: "수록곡 Ready to Love의 음악적 분위기를 시각 요소로 해석하고 앨범 콘셉트와 조화를 이루는 컬러 및 비주얼 구성에 중점",
     image: "./image/popup-project04.png",
-    icons: [
-      "./image/icon01.png",
-      "./image/icon02.png",
-      "./image/icon03.png",
-      "./image/icon07.png",
-      "./image/icon08.png"
-    ],
     buttons: [
       { text: "사이트 바로가기", url: "https://cookieo3o.github.io/seventeen/", class: "site-shortcut" }
     ]
@@ -216,100 +194,68 @@ const projects = [
     team: "1명",
     period: "5일",
     workType: "제품 상세 페이지 디자인",
-    desc: "기존 공장형 상세페이지를 브랜드 특성에 맞게 리디자인했습니다.\n핵심 정보는 강조되도록 구조를 재정리했으며 벡터 요소는 AI에 의존하지 않고 직접 제작해 완성도를 높였습니다.",
-    image: "./image/popup-project05.png",
-    icons: [
-      "./image/icon07.png",
-      "./image/icon08.png"
-    ]
+    design: "브랜드 특성을 반영한 상세페이지 리디자인 \n 정보 전달을 위한 레이아웃 및 콘텐츠 구조 재구성 \n 벡터 요소 직접 제작",
+    workPoint: "기존 공장형 디자인에서 벗어나 브랜드의 특성을 살리고 핵심 정보가 직관적으로 전달될 수 있는 구성과 시각적 완성도에 중점",
+    image: "./image/popup-project05.png"
   },
   {
     title: "우무 리브랜딩",
     team: "1명",
     period: "5일",
     workType: "리브랜딩",
-    desc: "'UMU’ 이니셜을 활용해 로고에 의미를 더하고 기존보다 귀엽고 활용도 높은 방향으로 디자하여  다양한 매체에 적용될 수 있도록 확장성을 고려했습니다.\n 처음 진행한 로고 작업이라 어려움도 있었지만 브랜드를 시각적으로 풀어내는 과정에서 많은 것을 배울 수 있었습니다.",
+    design: "UMU 이니셜을 활용한 로고 디자인 \n 브랜드의 귀엽고 친근한 이미지 반영 \n 다양한 매체 활용을 고려한 로고 응용 및 확장성 설계",
+    workPoint: "UMU 이니셜에 브랜드의 의미를 담아 차별화된 아이덴티티를 구축하고 다양한 매체에서도 일관되게 활용할 수 있는 로고 디자인에 중점",
     image: "./image/popup-project06.png",
-    icons: [
-      "./image/icon07.png",
-      "./image/icon08.png"
-    ],
     buttons: [
       { text: "기획서", url: "https://cookieo3o.github.io/siso/umu%20style%20guide.pdf" }
     ]
-  } ,
+  },
   {
     title: "인트로 디자인",
     team: "1명",
     period: "인트로 당 5시간",
     workType: "교육 콘텐츠 인트로",
-    desc: "교육 콘텐츠 인트로 화면 디자인 작업입니다.\n학습 콘텐츠 특성에 맞게 차분한 분위기와 높은 가독성을 중심으로 디자인했습니다.\n초반에는 방향을 잡는 데 어려움이 있었지만 작업을 통해 가독성과 색 사용, 제목 구성 방식에 대해 배울 수 있었습니다.",
-    image: "./image/popup-project07.png",
-    icons: [
-      "./image/icon07.png",
-      "./image/icon08.png"
-    ]
-  }
-  ,
+    design: "교육 콘텐츠 특성을 반영한 인트로 화면 디자인 \n 차분한 분위기를 고려한 컬러 및 레이아웃 구성 \n 가독성과 포인트를 높인 타이포그래피 및 제목 디자인",
+    workPoint: "학습 콘텐츠에 적합한 차분한 분위기를 조성하고 정보가 명확하게 전달될 수 있도록 가독성과 시각적 균형에 중점",
+    image: "./image/popup-project07.png"
+  },
   {
     title: "인트로 비디오 제작",
     team: "1명",
     period: "5시간",
     workType: "교육 콘텐츠 인트로 영상",
-    desc: "교육 콘텐츠 인트로 화면 영상 작업입니다.\nAfter Effects를 활용해 과하지 않으면서도 정적이지 않은 흐름으로 연출했습니다.\n플래시 작업 위주에서 처음 에펙으로 확장한 작업이었으며 모션과 타이밍에 대한 이해를 넓히는 계기가 되었습니다.",
-    image: "./image/한글 인트로.mp4",
-    icons: [
-      "./image/icon08.png",
-      "./image/icon10.png"
-    ]
-  }
-  ,
+    development: "After Effects를 활용한 인트로 영상 제작 \n 화면 전환 및 모션 효과 구현",
+    design: "교육 콘텐츠 특성을 반영한 영상 비주얼 구성 \n 차분한 분위기를 고려한 모션 스타일 및 화면 연출",
+    workPoint: "과하지 않으면서도 정적이지 않은 움직임을 구현하고 자연스러운 화면 흐름과 모션 타이밍 조절에 중점",
+    image: "./image/한글 인트로.mp4"
+  },
   {
     title: "레고 스토어",
     team: "1명",
     period: "10일",
     workType: "전자상거래 플랫폼 코딩",
-    desc: "반응형 전자상거래 플랫폼을 학습하기 위해 프로젝트를 진행했습니다. \n이 작업을 통해 시맨틱 태그에 대한 개념을 이해하게 되었고 자바스크립트 기본 구조에 대해 이해할 수 있었습니다.",
+    development: "전자상거래 플랫폼 페이지 퍼블리싱 \n JavaScript를 활용한 기능 구현 \n 반응형 웹 구현",
+    design: "전체 페이지 UI 디자인 \n 레이아웃 및 컬러 기획 \n 상품 이미지 및 시각 요소 구성",
+    workPoint: "시맨틱 태그를 활용한 구조 설계와 JavaScript의 기본 동작 원리를 이해하고 반응형 전자상거래 플랫폼 구현에 중점",
     image: "./image/popup-project09.png",
-    icons: [
-      "./image/icon01.png",
-      "./image/icon02.png",
-      "./image/icon03.png",
-      "./image/icon04.png",
-      "./image/icon05.png",
-      "./image/icon06.png",
-      "./image/icon07.png"
-    ]
-    ,
-    buttons: [      
+    buttons: [
       { text: "사이트 바로가기", url: "https://cookieo3o.github.io/lego-shop/", class: "site-shortcut" },
       { text: "GitHub", url: "https://github.com/cookieo3o/lego-shop" }
     ]
-  } 
-  ,
+  },
   {
     title: "BOOK STORE",
     team: "1명",
     period: "20일",
     workType: "리엑트 구현 및 학습",
-    desc: "리엑트 학습을 위해 프로젝트를 진행했습니다. \n 처음에는 어렵게 느껴져 많은 시행착오를 겪었지만 이 학습을 통해 간단한 기능을 구현할 수 있게 되었습니다. ",
+    development: "React 기반 페이지 구현 \n 컴포넌트를 활용한 UI 구성 \n JavaScript를 활용한 기능 구현",
+    design: "전체 페이지 UI 디자인 \n 레이아웃 및 컬러 구성 \n 시각 요소 디자인성",
+    workPoint: "React의 기본 구조와 컴포넌트 개념을 이해하고 디자인과 기능 구현을 병행하며 이해하고 학습하는데 중점",
     image: "./image/popup-project10.png",
-    icons: [
-      "./image/icon01.png",
-      "./image/icon02.png",
-      "./image/icon03.png",
-      "./image/icon04.png",
-      "./image/icon05.png",
-      "./image/icon06.png",
-      "./image/icon07.png",
-      "./image/icon13.png"
-    ]
-    ,
-    buttons: [      
+    buttons: [
       { text: "사이트 바로가기", url: "https://69b8e0cf2f6e526d0106d4fa--bookstore-renewal.netlify.app/", class: "site-shortcut" }
     ]
-  }
-  ,
+  },
   {
     title: "Oh! My Pudding",
     team: "1명",
@@ -317,15 +263,8 @@ const projects = [
     workType: "개인 브랜드 브랜딩",
     desc: "Oh! My Pudding은 이름 그대로 ‘오! 귀여운 나의 푸딩’ 이란 느낌의 감탄사를 염두에 두어지었습니다. \n 각각 다른 성격과 외형을 가진 푸딩 친구들의 굿즈와 그 푸딩들을 맛볼 수 있게 카페까지 같이 운영되는 걸 생각하며 작업 진행 중입니다. ",
     image: "./image/popup-project11.png",
-    icons: [
-      "./image/icon07.png",
-      "./image/icon08.png",
-      "./image/icon14.png"
-    ]
-    ,
-    buttons: [      
-    ]
-  }       
+    buttons: []
+  }
 ];
 
 
@@ -338,8 +277,9 @@ const cards = document.querySelectorAll('.project-card');
 const popupMediaWrap = document.querySelector('.popup-left');
 const popupTitle = document.querySelector('.popup-title');
 const popupDescTxt = document.querySelectorAll('.popup-desc-txt');
-const popupDescriptionWrap = document.querySelector('.popup-explain');
-const iconWrap = document.querySelector('.popup-icon-wrap');
+const popupDevelopment = document.querySelectorAll('.popup-explain-text')[0];
+const popupDesign = document.querySelectorAll('.popup-explain-text')[1];
+const popupWorkPoint = document.querySelectorAll('.popup-explain-text')[2];
 const buttonBox = document.querySelector('.button-box');
 
 
@@ -348,7 +288,7 @@ function openPopupById(id) {
   const data = projects[id];
   if (!data) return;
 
-  /* 왼쪽 미디어 */
+/* 왼쪽 미디어 */
   popupMediaWrap.innerHTML = '';
 
   if (data.image.endsWith('.mp4')) {
@@ -360,55 +300,90 @@ function openPopupById(id) {
     video.playsInline = true;
     video.controls = true;
     popupMediaWrap.appendChild(video);
-  } else {
+ } else {
     const img = document.createElement('img');
     img.src = data.image;
     popupMediaWrap.appendChild(img);
-  }
+ }
 
-  /* 기본 정보 */
+ /* 기본 정보 */
   popupTitle.textContent = data.title;
   popupDescTxt[0].textContent = data.team;
   popupDescTxt[1].textContent = data.period;
   popupDescTxt[2].textContent = data.workType;
 
-  /* 설명 */
-  const lines = data.desc.split('\n');
-  popupDescriptionWrap.innerHTML = lines
-    .map(line => `<p>${line}</p>`)
-    .join('');
+/* 설명 */
+//개발
+const developmentLines = (data.development || '').split('\n');
 
-  /* 아이콘 */
-  iconWrap.innerHTML = '';
-  if (data.icons) {
-    data.icons.forEach(icon => {
-      const div = document.createElement('div');
-      div.className = 'popup-icon';
+popupDevelopment.innerHTML = developmentLines
+  .filter(line => line.trim() !== '')
+  .map(line => `<p>${line}</p>`)
+  .join('');
 
-      const img = document.createElement('img');
-      img.src = icon;
+//디자인
+const designLines = (data.design || '').split('\n');
 
-      div.appendChild(img);
-      iconWrap.appendChild(div);
+popupDesign.innerHTML = designLines
+  .filter(line => line.trim() !== '')
+  .map(line => `<p>${line}</p>`)
+  .join('');
+
+//작업 포인트
+const workPointLines = (data.workPoint || '').split('\n');
+  
+popupWorkPoint.innerHTML = workPointLines
+  .filter(line => line.trim() !== '')
+  .map(line => `<p>${line}</p>`)
+  .join('');
+  
+//내용이 없는 영역 숨기기
+document.querySelectorAll('.popup-explain').forEach(section => {
+  const text = section.querySelector('.popup-explain-text');
+
+  section.style.display = text.textContent.trim() ? '' : 'none';
+});
+
+/* 버튼 */
+buttonBox.innerHTML = '';
+
+const buttonWrap = document.querySelector('.popup-button-wrap');
+const explainWrap = document.querySelector('.popup-explain-wrap');
+const popupRight = document.querySelector('.popup-right');
+
+if (data.buttons && data.buttons.length > 0) {
+  buttonWrap.style.display = '';
+
+  // 기존 설명 영역 스타일 복원
+  explainWrap.style.flex = '';
+  explainWrap.style.minHeight = '';
+  explainWrap.style.maxHeight = '';
+  explainWrap.style.height = '';
+
+  data.buttons.forEach(btn => {
+    const button = document.createElement('button');
+    button.className = `popup-btn ${btn.class ? btn.class : ''}`;
+    button.textContent = btn.text;
+
+    button.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (btn.url) window.open(btn.url);
     });
-  }
 
-  /* 버튼 */
-  buttonBox.innerHTML = '';
-  if (data.buttons) {
-    data.buttons.forEach(btn => {
-      const button = document.createElement('button');
-      button.className = `popup-btn ${btn.class ? btn.class : ''}`;
-      button.textContent = btn.text;
+    buttonBox.appendChild(button);
+  });
+} else {
+  buttonWrap.style.display = 'none';
 
-      button.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (btn.url) window.open(btn.url);
-      });
+  //설명 영역이 남은 공간을 채우도록 설정
+  popupRight.style.display = 'flex';
+  popupRight.style.flexDirection = 'column';
 
-      buttonBox.appendChild(button);
-    });
-  }
+  explainWrap.style.flex = '1 1 auto';
+  explainWrap.style.minHeight = '0';
+  explainWrap.style.maxHeight = 'none';
+  explainWrap.style.height = 'auto';
+}
 
   /* 팝업 열기 */
   popup.style.display = 'flex';
@@ -420,7 +395,7 @@ function openPopupById(id) {
 cards.forEach(card => {
   card.addEventListener('click', () => {
     openPopupById(card.dataset.id);
-  });
+ });
 });
 
 
@@ -469,5 +444,5 @@ mobileLinks.forEach(link => {
     mobileMenu.classList.remove('active');
     toggleBtn.classList.remove('active');
     document.body.classList.remove('menu-open');
-  });
+ });
 });

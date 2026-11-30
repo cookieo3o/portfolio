@@ -484,23 +484,15 @@ button {
     font-weight: 400;
     color: #333333;
   }
-  .popup-area .popup .popup-right .popup-content-wrap .popup-use-program .popup-desc-title {
-    font-size: 20px;
-    font-weight: 500;
-    color: #735A96;
-  }
-  .popup-area .popup .popup-right .popup-content-wrap .popup-use-program .popup-desc-txt {
-    font-size: 20px;
-    font-weight: 400;
-    color: #333333;
-  }
-  .popup-area .popup .popup-right .popup-content-wrap .popup-use-program .popup-icon-wrap {
-    gap: 10px;
-  }
   .popup-area .popup .popup-right .popup-explain-wrap {
-    max-height: 170px;
-    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    height: 210px;
+    max-height: 210px;
+    flex-shrink: 0;
     box-sizing: border-box;
+    overflow-y: auto;
   }
   .popup-area .popup .popup-right .popup-explain-wrap::-webkit-scrollbar {
     width: 15px;
@@ -509,21 +501,42 @@ button {
     border-right: none;
   }
   .popup-area .popup .popup-right .popup-explain-wrap::-webkit-scrollbar-thumb {
-    background: #69D791;
+    background: #A573DC;
     border: 2px solid #646464;
     border-right: none;
   }
-  .popup-area .popup .popup-right .popup-explain-wrap .popup-explain {
-    padding: 20px;
-    height: 170px;
+  .popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
   }
-  .popup-area .popup .popup-right .popup-explain-wrap .popup-explain p:last-child {
-    padding-bottom: 20px;
+  .popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner .popup-explain {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 15px 20px;
+    gap: 10px;
+  }
+  .popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner .popup-explain .popup-explain-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner .popup-explain p {
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 25px;
+    color: #333333;
+    text-align: justify;
+    text-align: left;
   }
   .popup-area .popup .popup-right .popup-button-wrap {
     flex-shrink: 0;
-    padding: 0px 20px;
-    height: 110px;
+    padding: 0px 10px;
+  }
+  .popup-area .popup .popup-right .popup-button-wrap .button-box {
+    padding: 0;
   }
   .popup-area .popup .popup-right .popup-button-wrap .button-box .popup-btn {
     padding: 5px 0;
@@ -539,38 +552,42 @@ button {
   .main-visual .logo-box .logo-explain {
     text-align: left;
   }
-  .infomation {
+  .profile-wrap .photo-txt {
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 15px;
+  }
+  .profile-wrap .infomation {
     width: 100%;
   }
-  .infomation .info-card {
+  .profile-wrap .infomation .info-card {
     padding: 25px;
     height: 395px;
   }
-  .infomation .info-card .profile-desc {
+  .profile-wrap .infomation .info-card .profile-desc {
     gap: 20px;
   }
-  .infomation .info-card .profile-desc .description {
+  .profile-wrap .infomation .info-card .profile-desc .description {
     display: flex;
-    gap: 105px;
   }
-  .infomation .info-card .profile-desc .description .subtitle {
+  .profile-wrap .infomation .info-card .profile-desc .description .subtitle {
     font-size: 18px;
     font-weight: 500;
     color: #735A96;
     letter-spacing: -1px;
     flex-shrink: 1;
   }
-  .infomation .info-card .profile-desc .description .desc {
+  .profile-wrap .infomation .info-card .profile-desc .description .desc {
     font-size: 18px;
     font-weight: 400;
     width: 170px;
   }
-  .infomation .info-card .profile-desc .description-long .subtitle {
+  .profile-wrap .infomation .info-card .profile-desc .description-long .subtitle {
     font-size: 18px;
     font-weight: 500;
     color: #735A96;
   }
-  .infomation .info-card .profile-desc .description-long .desc {
+  .profile-wrap .infomation .info-card .profile-desc .description-long .desc {
     font-size: 18px;
     font-weight: 400;
   }
@@ -874,13 +891,18 @@ button {
     border-block: 2px solid #646464;
   }
   .popup-area .popup .popup-left::-webkit-scrollbar {
-    width: 20px;
-    background: #FFFFFF;
+    display: none;
+  }
+  .popup-area .popup .popup-left video {
+    padding-top: 10%;
   }
   .popup-area .popup .popup-right {
     width: 100%;
     border-top: none;
     padding: 0;
+  }
+  .popup-area .popup .popup-right::-webkit-scrollbar {
+    display: none;
   }
   .popup-area .popup .popup-right .popup-content-wrap {
     border: none;
@@ -1540,7 +1562,7 @@ body {
   display: block;
 }
 
-/* ⭐팝업창⭐*/
+/* ⭐팝업창⭐ */
 .popup-area {
   position: fixed;
   inset: 0;
@@ -1599,7 +1621,8 @@ body {
 .popup-area .popup .popup-right .popup-content-wrap .popup-content {
   display: flex;
   flex-direction: column;
-  padding: 15px 35px;
+  gap: 15px;
+  padding: 15px 35px 10px 35px;
 }
 .popup-area .popup .popup-right .popup-content-wrap .popup-content .popup-title {
   font-size: 30px;
@@ -1610,7 +1633,6 @@ body {
 .popup-area .popup .popup-right .popup-content-wrap .popup-content .popup-desc {
   display: flex;
   gap: 10px;
-  margin-bottom: 20px;
 }
 .popup-area .popup .popup-right .popup-content-wrap .popup-content .popup-desc .popup-desc-txt {
   font-size: 20px;
@@ -1628,30 +1650,45 @@ body {
 .popup-area .popup .popup-right .popup-content-wrap .popup-content p:nth-child(2) {
   padding: 15px 0;
 }
-.popup-area .popup .popup-right .popup-content-wrap .popup-use-program .popup-icon-wrap {
-  display: flex;
-  gap: 20px;
-  margin-top: 15px;
-}
-.popup-area .popup .popup-right .popup-content-wrap .popup-use-program .popup-icon-wrap .popup-icon img {
-  width: 40px;
-  height: 40px;
-}
 .popup-area .popup .popup-right .popup-explain-wrap {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 275px;
+  flex-direction: column;
+  min-height: 420px;
+  max-height: 420px;
+  box-sizing: border-box;
+  flex-shrink: 0;
   border-bottom: 2px solid #646464;
+  overflow-y: auto;
 }
-.popup-area .popup .popup-right .popup-explain-wrap .popup-explain {
+.popup-area .popup .popup-right .popup-explain-wrap::-webkit-scrollbar {
+  width: 20px;
+  background: #FFFFFF;
+  border-left: 2px solid #646464;
+  border-right: 2px solid #646464;
+}
+.popup-area .popup .popup-right .popup-explain-wrap::-webkit-scrollbar-thumb {
+  background: #A573DC;
+  border: 2px solid #646464;
+}
+.popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 1;
+}
+.popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner .popup-explain {
   width: inherit;
   display: flex;
   flex-direction: column;
   padding: 15px 35px;
-  gap: 20px;
+  gap: 10px;
 }
-.popup-area .popup .popup-right .popup-explain-wrap .popup-explain p {
+.popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner .popup-explain .popup-explain-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner .popup-explain p {
   font-size: 18px;
   font-weight: 300;
   line-height: 25px;
@@ -1696,4 +1733,11 @@ body {
   font-size: 20px;
   font-weight: 500;
   color: #735A96;
+}
+
+.popup-explain-wrap .popup-explain-inner .popup-explain .popup-desc-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #735A96;
+  color: #FD5087;
 }/*# sourceMappingURL=style.css.map */
