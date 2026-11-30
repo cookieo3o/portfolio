@@ -423,7 +423,7 @@ button {
   .popup-area .popup {
     width: 100%;
     height: auto;
-    max-height: 80vh;
+    max-height: 60vh;
     display: flex;
   }
   .popup-area .popup .popup-close img {
@@ -501,7 +501,6 @@ button {
     border-right: none;
   }
   .popup-area .popup .popup-right .popup-explain-wrap::-webkit-scrollbar-thumb {
-    background: #A573DC;
     border: 2px solid #646464;
     border-right: none;
   }
@@ -1607,7 +1606,7 @@ body {
   border: 2px solid #646464;
 }
 .popup-area .popup .popup-left::-webkit-scrollbar-thumb {
-  background: #A573DC;
+  background: #FAFAFA;
   border: 2px solid #646464;
 }
 .popup-area .popup .popup-right {
@@ -1667,7 +1666,7 @@ body {
   border-right: 2px solid #646464;
 }
 .popup-area .popup .popup-right .popup-explain-wrap::-webkit-scrollbar-thumb {
-  background: #A573DC;
+  background: #FAFAFA;
   border: 2px solid #646464;
 }
 .popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner {

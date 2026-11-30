@@ -125,7 +125,7 @@
   }
 
   .profile-wrap {
-  width: 90%;
+     width: 90%;
     .photo-box {
       width: 500px;
       .photo-img {
@@ -358,7 +358,7 @@
       .popup {
         width: 100%;
         height: auto;
-        max-height: 80vh;
+        max-height: 60vh;
         display: flex;  
         .popup-close {
           img {
@@ -432,7 +432,6 @@
               border-right: none;
             }
             &::-webkit-scrollbar-thumb {
-              background: #A573DC;
               border: $border;
               border-right: none;
             }  

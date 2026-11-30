@@ -344,7 +344,7 @@
   .popup-area .popup {
     width: 100%;
     height: auto;
-    max-height: 80vh;
+    max-height: 60vh;
     display: flex;
   }
   .popup-area .popup .popup-close img {
@@ -422,7 +422,6 @@
     border-right: none;
   }
   .popup-area .popup .popup-right .popup-explain-wrap::-webkit-scrollbar-thumb {
-    background: #A573DC;
     border: 2px solid #646464;
     border-right: none;
   }
