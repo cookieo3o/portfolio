@@ -78,10 +78,14 @@ button {
   font-family: inherit;
 }
 
-/* 맥북 14인치 */
+/* 맥북 14인치일 때 팝업 사이즈 */
 @media (max-width: 1513px) {
-  .main-visual .logo-box .logo svg {
-    left: 30px;
+  .popup-area .popup {
+    height: 720px;
+  }
+  .popup-area .popup .popup-right .popup-explain-wrap {
+    min-height: 330px;
+    max-height: 330px;
   }
 }
 @media (max-width: 768px) {
@@ -1583,6 +1587,7 @@ body {
   position: absolute;
   top: 5px;
   right: 5px;
+  cursor: pointer;
 }
 .popup-area .popup .popup-left {
   overflow-y: auto;
@@ -1609,6 +1614,9 @@ body {
   background: #FAFAFA;
   border: 2px solid #646464;
 }
+.popup-area .popup .popup-left::-webkit-scrollbar-thumb:active {
+  background: #E1DCFF;
+}
 .popup-area .popup .popup-right {
   margin-top: 50px;
   border-top: 2px solid #646464;
@@ -1621,7 +1629,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 15px;
-  padding: 15px 35px 10px 35px;
+  padding: 15px 35px 15px 35px;
 }
 .popup-area .popup .popup-right .popup-content-wrap .popup-content .popup-title {
   font-size: 30px;
@@ -1668,6 +1676,9 @@ body {
 .popup-area .popup .popup-right .popup-explain-wrap::-webkit-scrollbar-thumb {
   background: #FAFAFA;
   border: 2px solid #646464;
+}
+.popup-area .popup .popup-right .popup-explain-wrap::-webkit-scrollbar-thumb:active {
+  background: #E1DCFF;
 }
 .popup-area .popup .popup-right .popup-explain-wrap .popup-explain-inner {
   display: flex;

@@ -344,7 +344,7 @@ const popupRight = document.querySelector('.popup-right');
 if (data.buttons && data.buttons.length > 0) {
   buttonWrap.style.display = '';
 
-  // 기존 설명 영역 스타일 복원
+  //기존 설명 영역 스타일 복원
   explainWrap.style.flex = '';
   explainWrap.style.minHeight = '';
   explainWrap.style.maxHeight = '';
@@ -378,8 +378,25 @@ if (data.buttons && data.buttons.length > 0) {
   /* 팝업 열기 */
   popup.style.display = 'flex';
   document.body.style.overflow = 'hidden';
+  document.documentElement.style.overflow = 'hidden';
 }
 
+/* 팝업 열렸을 때 배경 스크롤 차단 */
+function preventBackgroundScroll(e) {
+  if (popup.style.display === 'flex' && !popup.contains(e.target)) {
+    e.preventDefault();
+  }
+}
+
+//마우스 휠 차단
+window.addEventListener('wheel', preventBackgroundScroll, {
+  passive: false
+});
+
+//터치 스크롤 차단
+window.addEventListener('touchmove', preventBackgroundScroll, {
+  passive: false
+});
 
 /* 카드 클릭 → 팝업 */
 cards.forEach(card => {
@@ -392,7 +409,9 @@ cards.forEach(card => {
 /* 팝업 닫기 */
 function closePopup() {
   popup.style.display = 'none';
+
   document.body.style.overflow = '';
+  document.documentElement.style.overflow = '';
 }
 
 closeBtn.addEventListener('click', closePopup);

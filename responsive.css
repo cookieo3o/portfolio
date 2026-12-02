@@ -1,8 +1,12 @@
 @charset "UTF-8";
-/* 맥북 14인치 */
+/* 맥북 14인치일 때 팝업 사이즈 */
 @media (max-width: 1513px) {
-  .main-visual .logo-box .logo svg {
-    left: 30px;
+  .popup-area .popup {
+    height: 720px;
+  }
+  .popup-area .popup .popup-right .popup-explain-wrap {
+    min-height: 330px;
+    max-height: 330px;
   }
 }
 @media (max-width: 768px) {

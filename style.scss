@@ -615,6 +615,7 @@ body {
       position: absolute;
       top: 5px;
       right: 5px;
+      cursor: pointer;
     }
     .popup-left {
       overflow-y: auto;
@@ -638,6 +639,9 @@ body {
         background: #FAFAFA;    
         border: $border;
       }
+      &::-webkit-scrollbar-thumb:active {
+        background: #E1DCFF;
+      }
     }
     .popup-right {
       margin-top: 50px;
@@ -649,7 +653,7 @@ body {
           display: flex;
           flex-direction: column;
           gap: 15px;
-          padding: 15px 35px 10px 35px;
+          padding: 15px 35px 15px 35px;
           .popup-title {
             @include project-title;    
             margin-bottom: 10px;      
@@ -689,6 +693,9 @@ body {
           &::-webkit-scrollbar-thumb {
             background: #FAFAFA;   
             border: $border;
+          }
+          &::-webkit-scrollbar-thumb:active {
+            background: #E1DCFF;
           }
         .popup-explain-inner {
           display: flex;
