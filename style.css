@@ -552,6 +552,9 @@ button {
   .header {
     display: none;
   }
+  .main-visual .logo-box #wave {
+    top: 330px;
+  }
   .main-visual .logo-box .logo-explain {
     text-align: left;
   }
@@ -725,9 +728,6 @@ button {
     bottom: -2px;
     right: -25px;
     background: #646464;
-  }
-  .main-visual .logo-box #wave {
-    top: 258px;
   }
   .main-visual .inner {
     width: 90%;
@@ -1276,8 +1276,17 @@ body {
 }
 .stack .inner .icon-wrap {
   display: flex;
+  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 40px;
+  width: 95%;
+  gap: 15px;
+}
+.stack .inner .icon-wrap .icon {
+  width: 80px;
+  height: 80px;
+}
+.stack .inner .icon-wrap .icon img {
+  width: 100%;
 }
 
 .project {

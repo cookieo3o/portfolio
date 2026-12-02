@@ -473,6 +473,9 @@
   .header {
     display: none;
   }
+  .main-visual .logo-box #wave {
+    top: 330px;
+  }
   .main-visual .logo-box .logo-explain {
     text-align: left;
   }
@@ -646,9 +649,6 @@
     bottom: -2px;
     right: -25px;
     background: #646464;
-  }
-  .main-visual .logo-box #wave {
-    top: 258px;
   }
   .main-visual .inner {
     width: 90%;

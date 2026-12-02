@@ -487,6 +487,9 @@
 
   .main-visual {
     .logo-box {
+      #wave {
+        top: 330px;
+      }
       .logo-explain {
         text-align: left;
       }
@@ -661,9 +664,6 @@
           right: -25px;
           background: #646464;
         }
-      }
-      #wave {
-        top: 258px;
       }
     }
 
