@@ -78,16 +78,6 @@ button {
   font-family: inherit;
 }
 
-/* 맥북 14인치일 때 팝업 사이즈 */
-@media (max-width: 1513px) {
-  .popup-area .popup {
-    height: 720px;
-  }
-  .popup-area .popup .popup-right .popup-explain-wrap {
-    min-height: 330px;
-    max-height: 330px;
-  }
-}
 @media (max-width: 768px) {
   /* 공통 부분 */
   body {
@@ -232,7 +222,7 @@ button {
   .profile-wrap .infomation .info-card .profile-desc .description .subtitle {
     font-size: 18px;
     font-weight: 500;
-    color: #735A96;
+    color: #9173BE;
     letter-spacing: -1px;
     flex-shrink: 1;
   }
@@ -244,7 +234,7 @@ button {
   .profile-wrap .infomation .info-card .profile-desc .description-long .subtitle {
     font-size: 18px;
     font-weight: 500;
-    color: #735A96;
+    color: #9173BE;
   }
   .profile-wrap .infomation .info-card .profile-desc .description-long .desc {
     font-size: 18px;
@@ -269,11 +259,15 @@ button {
     padding-left: 0;
   }
   .stack .inner .icon-wrap {
-    gap: 15px;
+    justify-content: left;
+    width: 100%;
   }
-  .stack .inner .icon-wrap .icon img {
+  .stack .inner .icon-wrap .icon {
     width: 55px;
     height: 55px;
+  }
+  .stack .inner .icon-wrap .icon img {
+    width: 100%;
   }
   .project {
     width: 100%;
@@ -288,16 +282,12 @@ button {
   }
   .project .inner .tab-box .tab {
     font-size: 20px;
-    font-weight: 500;
+    font-weight: 400;
     color: #646464;
-    padding: 10px 20px;
+    padding: 5px 30px;
   }
   .project .project-card-wrap {
     border-top: 2px solid #646464;
-  }
-  .project .project-card-wrap .project03 .card-logo img {
-    height: 30px;
-    width: auto;
   }
   .project .project-card-wrap .project-card {
     display: flex;
@@ -310,19 +300,23 @@ button {
   .project .project-card-wrap .project-card .card-left {
     flex: 1;
     padding: 40px;
-  }
-  .project .project-card-wrap .project-card .card-left .card-logo img {
-    width: 50px;
+    gap: 30px;
   }
   .project .project-card-wrap .project-card .card-left .card-title {
     font-size: 25px;
+  }
+  .project .project-card-wrap .project-card .card-left .overview-box .card-desc {
+    font-size: 20px;
+  }
+  .project .project-card-wrap .project-card .card-left .overview-box .overview-desc p {
+    font-size: 17px;
+    line-height: 30px;
   }
   .project .project-card-wrap .project-card .card-left .contribution-box {
     display: flex;
     flex-direction: column;
     gap: 10px;
     width: 100%;
-    padding-top: 20px;
   }
   .project .project-card-wrap .project-card .card-left .contribution-box .contribution-title {
     display: flex;
@@ -341,8 +335,7 @@ button {
   .project .project-card-wrap .project-card .card-left .contribution-box .contribution-title .card-desc {
     font-size: 20px;
     font-weight: 500;
-    color: #735A96;
-    font-size: 20px;
+    color: #9173BE;
   }
   .project .project-card-wrap .project-card .card-left .contribution-box .contribution {
     width: inherit;
@@ -352,11 +345,10 @@ button {
   }
   .project .project-card-wrap .project-card .card-left .contribution-box .contribution .contribution-txt {
     font-size: 20px;
-    line-height: 30px;
+    line-height: 35px;
     font-weight: 400;
     color: #333333;
-    width: 20%;
-    font-size: 18px;
+    font-size: 17px;
   }
   .project .project-card-wrap .project-card .card-left .contribution-box .contribution .contribution-percent {
     width: 80%;
@@ -426,9 +418,10 @@ button {
   /* 팝업창 */
   .popup-area .popup {
     width: 100%;
-    height: auto;
-    max-height: 60vh;
     display: flex;
+    height: 90vh;
+    max-height: 630px;
+    min-height: 0px;
   }
   .popup-area .popup .popup-close img {
     width: 30px;
@@ -481,7 +474,7 @@ button {
   .popup-area .popup .popup-right .popup-content-wrap .popup-content .popup-desc .popup-desc-title {
     font-size: 20px;
     font-weight: 500;
-    color: #735A96;
+    color: #9173BE;
   }
   .popup-area .popup .popup-right .popup-content-wrap .popup-content .popup-desc .popup-desc-txt {
     font-size: 20px;
@@ -579,7 +572,7 @@ button {
   .profile-wrap .infomation .info-card .profile-desc .description .subtitle {
     font-size: 18px;
     font-weight: 500;
-    color: #735A96;
+    color: #9173BE;
     letter-spacing: -1px;
     flex-shrink: 1;
   }
@@ -591,7 +584,7 @@ button {
   .profile-wrap .infomation .info-card .profile-desc .description-long .subtitle {
     font-size: 18px;
     font-weight: 500;
-    color: #735A96;
+    color: #9173BE;
   }
   .profile-wrap .infomation .info-card .profile-desc .description-long .desc {
     font-size: 18px;
@@ -801,7 +794,7 @@ button {
   }
   .project .inner .tab-box .tab {
     font-size: 20px;
-    font-weight: 500;
+    font-weight: 400;
     color: #646464;
     font-size: 15px;
     line-height: 15px;
@@ -1228,7 +1221,7 @@ body {
 .profile-wrap .infomation .info-card .profile-desc .description .subtitle {
   font-size: 30px;
   font-weight: 500;
-  color: #735A96;
+  color: #9173BE;
 }
 .profile-wrap .infomation .info-card .profile-desc .description .desc {
   display: flex;
@@ -1243,7 +1236,7 @@ body {
 .profile-wrap .infomation .info-card .profile-desc .description-long .subtitle {
   font-size: 30px;
   font-weight: 500;
-  color: #735A96;
+  color: #9173BE;
 }
 .profile-wrap .infomation .info-card .profile-desc .description-long .desc {
   display: flex;
@@ -1312,7 +1305,7 @@ body {
 }
 .project .inner .tab-box .tab {
   font-size: 30px;
-  font-weight: 500;
+  font-weight: 400;
   color: #646464;
   flex: 1;
   padding: 15px 50px;
@@ -1323,6 +1316,7 @@ body {
 }
 .project .inner .tab-box .tab:hover, .project .inner .tab-box .tab.active {
   color: #FFFFFF;
+  font-weight: 450;
   box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.1);
 }
 .project .inner .tab-box .tab:nth-child(1):hover, .project .inner .tab-box .tab:nth-child(1).active {
@@ -1354,19 +1348,40 @@ body {
   flex: 1;
   justify-content: center;
   flex-direction: column;
-  gap: 20px;
+  gap: 40px;
 }
 .project .project-card-wrap .project-card .card-left .card-title {
   font-size: 30px;
   font-weight: 500;
   color: #333333;
 }
+.project .project-card-wrap .project-card .card-left .overview-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+.project .project-card-wrap .project-card .card-left .overview-box .card-desc {
+  font-size: 20px;
+  font-weight: 500;
+  color: #9173BE;
+  font-size: 25px;
+}
+.project .project-card-wrap .project-card .card-left .overview-box .overview-desc {
+  width: 100%;
+}
+.project .project-card-wrap .project-card .card-left .overview-box .overview-desc p {
+  font-size: 20px;
+  line-height: 35px;
+  font-weight: 400;
+  color: #333333;
+  text-align: justify;
+}
 .project .project-card-wrap .project-card .card-left .contribution-box {
   display: flex;
   flex-direction: column;
   gap: 15px;
   width: 100%;
-  padding-top: 60px;
 }
 .project .project-card-wrap .project-card .card-left .contribution-box .contribution-title {
   display: flex;
@@ -1385,7 +1400,7 @@ body {
 .project .project-card-wrap .project-card .card-left .contribution-box .contribution-title .card-desc {
   font-size: 20px;
   font-weight: 500;
-  color: #735A96;
+  color: #9173BE;
   font-size: 25px;
 }
 .project .project-card-wrap .project-card .card-left .contribution-box .contribution {
@@ -1393,14 +1408,13 @@ body {
   display: flex;
   flex-direction: row;
   align-items: center;
+  gap: 15px;
 }
 .project .project-card-wrap .project-card .card-left .contribution-box .contribution .contribution-txt {
   font-size: 20px;
-  line-height: 30px;
+  line-height: 35px;
   font-weight: 400;
   color: #333333;
-  width: 20%;
-  font-size: 25px;
 }
 .project .project-card-wrap .project-card .card-left .contribution-box .contribution .contribution-percent {
   width: 80%;
@@ -1429,7 +1443,6 @@ body {
 .project .project-card-wrap .project-card .card-left .card-icon-box {
   display: flex;
   justify-content: space-between;
-  margin-top: 60px;
 }
 .project .project-card-wrap .project-card .card-left .card-icon-box .card-icon {
   display: flex;
@@ -1751,13 +1764,13 @@ body {
 .popup-desc-title {
   font-size: 20px;
   font-weight: 500;
-  color: #735A96;
+  color: #9173BE;
 }
 
 /* 팝업 공통 부분 - 설명 */
 .popup-explain-wrap .popup-explain-inner .popup-explain .popup-desc-title {
   font-size: 20px;
   font-weight: 500;
-  color: #735A96;
+  color: #9173BE;
   color: #FD5087;
 }/*# sourceMappingURL=style.css.map */

@@ -1,19 +1,5 @@
 @import 'mixin', 'variable';
 
-/* 맥북 14인치일 때 팝업 사이즈 */
-@media (max-width: 1513px) {
-  .popup-area {
-    .popup {
-      height: 720px;
-      .popup-right {
-        .popup-explain-wrap {
-          min-height: 330px;
-          max-height: 330px;
-        }
-      }
-    }
-  }
-}
 
 @media (max-width: 768px) {  
 /* 공통 부분 */
@@ -192,70 +178,69 @@
       margin: 0 auto;
       padding-left: 0;
       .icon-wrap {
-        gap: 15px;
+        justify-content: left;
+        width: 100%;
         .icon {
+          width: 55px;
+          height: 55px;
           img {
-            width: 55px;
-            height: 55px;
+            width: 100%;
           }
         }
       }
     }
   }
 
-  .project {
-    width: 100%;
-    .inner {
-      width: 90%;
-      padding: 30px 30px 0px 30px;
-      border-bottom: none;
-      .tab-box {
-        gap: 10px;
-        .tab {
-          @include button-txt-res;
-          padding: 10px 20px;
-        }
+.project {
+  width: 100%;
+  .inner {
+    width: 90%;
+    padding: 30px 30px 0px 30px;
+    border-bottom: none;
+    .tab-box {
+      gap: 10px;
+      .tab {
+        @include button-txt-res;
+        padding: 5px 30px;
       }
     }
-
-    .project-card-wrap {
-      border-top: $border;   
-      .project03 {
-        .card-logo {
-          img {
-            height: 30px;  //원하는 크기로 조절
-            width: auto;  //비율 유지
-          }
-        }
-      }
+  }
+  .project-card-wrap {
+    border-top: $border;
     .project-card {
-      display: flex;      
+      display: flex;
       cursor: pointer;
-      border-bottom: $border;      
+      border-bottom: $border;
       &:last-child {
         border-bottom: none;
       }
       .card-left {
         flex: 1;
-        padding: 40px;    
-        .card-logo {
-          img {
-            width: 50px;
-          }
-        }
+        padding: 40px;
+        gap: 30px;
         .card-title {
           font-size: 25px;
+        }
+        .overview-box {
+          .card-desc {
+            font-size: 20px;
+          }
+          .overview-desc {
+            p {
+              font-size: 17px;
+              line-height: 30px;
+            }
+          }
         }
         .contribution-box {
           display: flex;
           flex-direction: column;
           gap: 10px;
           width: 100%;
-          padding-top: 20px;
           .contribution-title {
             display: flex;
             flex-direction: row;
-            align-items: center; 
+            align-items: center;
             gap: 10px;
             .responsive-badge {
               padding: 5px;
@@ -267,18 +252,16 @@
             }
             .card-desc {
               @include project-res;
-              font-size: 20px;
             }
           }
           .contribution {
             width: inherit;
             display: flex;
             flex-direction: row;
-            align-items: center; 
+            align-items: center;
             .contribution-txt {
-              @include project-desc;              
-              width: 20%;
-              font-size: 18px;
+              @include project-desc;
+              font-size: 17px;
             }
             .contribution-percent {
               width: 80%;
@@ -306,11 +289,9 @@
             }
           }
         }
-        
-        
         .card-icon-box {
           display: flex;
-          justify-content: space-between;          
+          justify-content: space-between;
           margin-top: 20px;
           .card-icon {
             display: flex;
@@ -325,8 +306,8 @@
               gap: 10px;
             }
           }
-          .card-more {            
-            align-self: flex-end;            
+          .card-more {
+            align-self: flex-end;
             img {
               display: block;
               transform: rotate(0deg);
@@ -335,7 +316,7 @@
           }
         }
       }
-      .card-right {  
+      .card-right {
         flex: 1;
         border-left: $border;
         overflow: hidden;
@@ -344,24 +325,24 @@
           height: 100%;
           object-fit: cover;
           transition: transform 0.3s ease;
-        }      
-     }
-    }
+        }
+      }
     }
   }
-  
+}
 
-  .project-flower {
-    display: none;
-  }
+.project-flower {
+  display: none;
+}
 
   /* 팝업창 */
     .popup-area {
       .popup {
         width: 100%;
-        height: auto;
-        max-height: 60vh;
         display: flex;  
+        height: 90vh;
+        max-height: 630px;
+        min-height: 0px;
         .popup-close {
           img {
             width: 30px;

@@ -33,13 +33,13 @@
 @mixin sub-title {
   font-size: 30px;
   font-weight: 500;
-  color: #735A96;
+  color: #9173BE;
 }
 
 @mixin sub-title-res {
   font-size: 18px;
   font-weight: 500;
-  color: #735A96;
+  color: #9173BE;
 }
 
 @mixin desc {
@@ -54,13 +54,13 @@
 
 @mixin button-txt {
   font-size: 30px;
-  font-weight: 500;
+  font-weight: 400;
   color: #646464;
 }
 
 @mixin button-txt-res {
   font-size: 20px;
-  font-weight: 500;
+  font-weight: 400;
   color: #646464;
 }
 
@@ -78,7 +78,7 @@
 
 @mixin project-desc {
   font-size: 20px;
-  line-height: 30px;
+  line-height: 35px;
   font-weight: 400;
   color: #333333;
 }
@@ -93,13 +93,13 @@
 @mixin project-res {
   font-size: 20px;
   font-weight: 500;
-  color: #735A96;
+  color: #9173BE;
 }
 
 @mixin project-res-res {
   font-size: 20px;
   font-weight: 500;
-  color: #735A96;
+  color: #9173BE;
 }
 
 @mixin popup-desc {

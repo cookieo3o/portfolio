@@ -314,7 +314,7 @@ body {
     bottom: -5px;
     z-index: -10;
   }
-  .inner { 
+  .inner {
     margin-left: 100px;
     align-items: flex-start;
     flex-direction: column;
@@ -362,7 +362,8 @@ body {
         border: $border;
         transition: color 0.3s ease, background-color 0.5s ease;
         &:hover, &.active {
-          color: #FFFFFF;        
+          color: #FFFFFF;  
+          font-weight: 450;      
           box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.1);
         }
         &:nth-child(1):hover, &:nth-child(1).active {
@@ -395,16 +396,32 @@ body {
         flex: 1;
         justify-content: center;
         flex-direction: column;        
-        gap: 20px;
+        gap: 40px;
         .card-title {
           @include project-title;
+        }
+        .overview-box {
+          display: flex;
+          flex-direction: column;
+          gap: 15px;
+          width: 100%;
+          .card-desc {
+            @include project-res;
+            font-size: 25px;   
+          }
+          .overview-desc {
+            width: 100%;
+            p {
+              @include project-desc; 
+              text-align: justify;
+            }
+          }
         }
         .contribution-box {
           display: flex;
           flex-direction: column;
           gap: 15px;
           width: 100%;
-          padding-top: 60px;
           .contribution-title {
             display: flex;
             flex-direction: row;
@@ -428,10 +445,9 @@ body {
             display: flex;
             flex-direction: row;
             align-items: center; 
+            gap: 15px;
             .contribution-txt {
               @include project-desc;              
-              width: 20%;
-              font-size: 25px;
             }
             .contribution-percent {
               width: 80%;
@@ -459,11 +475,9 @@ body {
             }
           }
         }
-        
         .card-icon-box {
           display: flex;
           justify-content: space-between;          
-          margin-top: 60px;
           .card-icon {
             display: flex;
             flex-direction: column;
