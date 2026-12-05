@@ -200,9 +200,7 @@ button {
     width: 100%;
   }
   .profile-wrap .photo-box .photo-txt {
-    font-size: 20px;
-    font-weight: 400;
-    color: #333333;
+    font-size: 25px;
     padding: 0 30px;
   }
   .profile-wrap .infomation {

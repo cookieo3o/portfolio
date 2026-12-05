@@ -121,10 +121,10 @@
           width: 100%;
         }
       }
-      .photo-txt {
-        @include popup-desc;
-        padding: 0 30px;
-      }
+    }
+    .photo-txt {
+      font-size: 25px;
+      line-height: 35px;
     }
 
     .infomation {
